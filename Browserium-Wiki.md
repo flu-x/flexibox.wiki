@@ -9,13 +9,16 @@
 
 ### Medium priority
 ->->->->->->->->->->->->
-* [ ] Write unit tests using unittest in python.
+* [x] Write unit tests using unittest in python.
 * [ ] Process to stash the logs in database.
 * [ ] Set up pipeline for Travis CI to run integrations during pull request.
+    * [x] Set up Unit tests on Travis CI
+    * [ ] Set up Functional tests on Travis CI 
 * [ ] Provide functionality for reporting as an inbuilt service in the module. (Support for allure reporting)
 )
 * [x] Write bash script for release cycle to release version of the module on PyPi.
 * [ ] Test run bash script to deploy a release automatically.
+* [ ] Use composition over inheritance for better code optimisation.
 
 ### Low priority
 ->->->->->->->->->
