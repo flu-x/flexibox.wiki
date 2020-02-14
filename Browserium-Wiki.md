@@ -29,7 +29,7 @@
 ->->->->->->->->->->->
 
 ### High priority (This would be altogether a different project setup)
-* [ ] Install docker locally.
+* [x] Install docker locally.
 * [ ] Make browserium as a part of the orchestration process.
 * [ ] Code would be present on local and the trigger would be placed in to run the respective programs on a docker engine
 
