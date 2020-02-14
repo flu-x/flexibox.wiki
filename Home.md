@@ -21,6 +21,8 @@ virtualenv -p python3 venv
 ```
 
 # Pass additional arguments to chrome through browserium
+```
 self.driver = chromeDriver.set_chromedriver_object(chromeArgs=['--headless',
                                                                '--no-sandbox',
                                                                '--disable-dev-shm-usage'])
+```
