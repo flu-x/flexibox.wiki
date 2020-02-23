@@ -26,3 +26,8 @@ self.driver = chromeDriver.set_chromedriver_object(chromeArgs=['--headless',
                                                                '--no-sandbox',
                                                                '--disable-dev-shm-usage'])
 ```
+# Installation from github
+To install the module using Github execute the following command
+```
+pip install git+git://github.com/flu-x/flexibox.git@develop
+```
