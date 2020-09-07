@@ -1,4 +1,4 @@
-# ROAD MAP - BROWSERIUM
+# ROAD MAP - FLEXIBOX
 
 ### High priority
 ->->->->->->->->->
